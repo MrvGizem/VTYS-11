@@ -1,5 +1,5 @@
 // Başlangıçta bütün düğümleri silemke istersek aşağıdak komutu çalıştırabiliriz.
-// MATCH (n) DETACH DELETE (n)
+// MATCH (n) DETACH DELETE n
 
 // 1. Müşteri düğümlerinin oluşturulması
 
